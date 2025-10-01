@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MindMate — Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <div class="home-root">
+      <aside class="sidebar" aria-label="Chat history sidebar">
+        <div class="sidebar-header">
+          <h2>Chats</h2>
+          <button
+            class="close-sidebar"
+            id="closeSidebar"
+            aria-label="Close sidebar"
+          >
+            ✕
+          </button>
+        </div>
+        <ul class="chat-list">
+          <li>Breathing exercises</li>
+          <li>Journaling prompts</li>
+          <li>Daily check-in</li>
+          <li>Sleep routine ideas</li>
+          <li>Mindfulness tips</li>
+        </ul>
+      </aside>
+
+      <div class="overlay" id="overlay" tabindex="-1" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <button class="icon-btn" aria-label="Profile">
+          <span class="avatar"></span>
+        </button>
+        <div class="brand">MindMate</div>
+        <button
+          class="icon-btn"
+          id="hamburger"
+          aria-label="Open menu"
+          aria-controls="sidebar"
+          aria-expanded="false"
+        >
+          <span class="hamburger"></span>
+        </button>
+      </header>
+
+      <main class="chat-area" id="chatArea" aria-live="polite">
+        <div class="bubble bot">
+          Hello! I'm here to support you. How are you feeling today?
+        </div>
+        <div class="bubble user">I'm feeling a bit overwhelmed.</div>
+        <div class="bubble bot">
+          Thanks for sharing. Would a short breathing exercise help?
+        </div>
+      </main>
+
+      <footer class="composer">
+        <form id="messageForm" class="composer-form" autocomplete="off">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="Type a message..."
+            aria-label="Message input"
+          />
+          <button type="submit" class="send-btn">Send</button>
+        </form>
+      </footer>
+    </div>
+
+    <script src="home.js"></script>
+  </body>
+</html>
